@@ -13,3 +13,6 @@ venv/
 *.pem
 *.key
 .DS_Store
+
+# 3D renders before they are prepared for the web
+/renders/
