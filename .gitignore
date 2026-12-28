@@ -1,0 +1,15 @@
+# made by build/build.py
+/index.html
+/creations.html
+/marketing.html
+
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+.DS_Store
